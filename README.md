@@ -33,6 +33,8 @@
 | [**n8n-production-stack**](https://github.com/davi-kniggendorf/n8n-production-stack) | Self-hosted n8n with PostgreSQL, Caddy HTTPS, daily backups, health checks and AI automation workflows (lead intake with LLM classification, error handling, daily reports) |
 | [**llm-app-observability**](https://github.com/davi-kniggendorf/llm-app-observability) | Monitoring, logging and token-cost tracking for an LLM-powered API with Prometheus, Grafana, Loki, Promtail and Alertmanager |
 | [**k8s-cicd-pipeline**](https://github.com/davi-kniggendorf/k8s-cicd-pipeline) | CI/CD with GitHub Actions, Trivy security scanning, GHCR, Helm on Kubernetes and Terraform |
+| [**ai-app-to-production**](https://github.com/davi-kniggendorf/ai-app-to-production) | Deploy kit that takes an AI-built app (Lovable, Bolt, Cursor) to production: Docker, Caddy HTTPS, PostgreSQL backups, Uptime Kuma, CI/CD with rollback and VPS hardening |
+| [**whatsapp-ai-assistant-n8n**](https://github.com/davi-kniggendorf/whatsapp-ai-assistant-n8n) | WhatsApp AI assistant with n8n: FAQ answers with RAG (pgvector), appointment booking and human handoff |
 
 ## 🏅 Certifications
 
