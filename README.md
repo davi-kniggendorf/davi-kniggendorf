@@ -26,17 +26,17 @@
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
 
+## 🚀 Featured projects
+
+| Project | What it shows |
+|---|---|
+| [**n8n-production-stack**](https://github.com/davi-kniggendorf/n8n-production-stack) | Self-hosted n8n with PostgreSQL, Caddy HTTPS, daily backups, health checks and AI automation workflows (lead intake with LLM classification, error handling, daily reports) |
+| [**llm-app-observability**](https://github.com/davi-kniggendorf/llm-app-observability) | Monitoring, logging and token-cost tracking for an LLM-powered API with Prometheus, Grafana, Loki, Promtail and Alertmanager |
+| [**k8s-cicd-pipeline**](https://github.com/davi-kniggendorf/k8s-cicd-pipeline) | CI/CD with GitHub Actions, Trivy security scanning, GHCR, Helm on Kubernetes and Terraform |
+
 ## 🏅 Certifications
 
 - [Oracle Cloud Infrastructure 2025 Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=0B2E50D9AF913E25E5B2F2B8A549C6E4A678720B828F42D899DD76B31F27351F)
-
-## 🚧 Currently building
-
-Portfolio projects, coming soon to this profile:
-
-- **n8n-production-stack** — self-hosted n8n with PostgreSQL, HTTPS, backups and AI automation workflows
-- **llm-app-observability** — monitoring, logging and token-cost tracking for an LLM-powered API
-- **k8s-cicd-pipeline** — GitHub Actions + Trivy + Helm + Terraform, end to end
 
 ## 🤝 Work with me
 
